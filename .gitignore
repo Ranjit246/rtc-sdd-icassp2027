@@ -1,0 +1,34 @@
+# Data — RTCFake is gated, large (~22 GB compressed) and must not be redistributed
+data/*
+!data/.gitkeep
+
+# Model weights & experiment output
+*.pt
+*.pth
+*.ckpt
+exp/
+runs/
+wandb/
+results/*
+!results/.gitkeep
+
+# Scores / submissions
+*.score
+submission*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# written by scripts/sync.sh at sync time; would otherwise make the tree
+# permanently dirty and defeat the dirty-tree reproducibility check
+GIT_SHA

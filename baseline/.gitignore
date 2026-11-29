@@ -1,0 +1,4 @@
+# Populated by scripts/fetch_baseline.sh -- upstream has no licence, so it is not committed.
+*
+!.gitignore
+!UPSTREAM.md
